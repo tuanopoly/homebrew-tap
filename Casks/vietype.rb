@@ -1,6 +1,6 @@
 cask "vietype" do
-  version "0.9.0"
-  sha256 "79f181711f6008d65d7c76a7d5475479a2236f34a1add6d34f0b7664a54938ed"
+  version "0.9.1"
+  sha256 "938b1b42f10b5209712c6387552803a44a2eaa6d1f491a298796e20fd760313a"
 
   url "https://github.com/tuanopoly/vietype/releases/download/v#{version}/vietype-mac-v#{version}.dmg"
   name "vietype"
